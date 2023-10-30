@@ -1,4 +1,4 @@
-A continuación Se muestra un resumen del DevOpsDays Bogota 2023, el cual contaran con las imagenes de los spikers. 
+A continuación se muestra un resumen del DevOpsDays Bogota 2023, el cual contaran con las imagenes de los spikers de los cuales estuve presente. 
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
