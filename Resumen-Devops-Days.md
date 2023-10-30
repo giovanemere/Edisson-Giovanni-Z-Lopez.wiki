@@ -56,3 +56,5 @@ Folder | Tema | Resumen
 </html>
 
 Folder de imagenes: https://github.com/giovanemere/Edisson-Giovanni-Z-Lopez/tree/gh-pages/DevopsDays/20223/imagenes
+![image](https://github.com/giovanemere/Edisson-Giovanni-Z-Lopez/assets/12172387/5973ee1e-1157-4a3a-afed-6b760c355b76)
+
