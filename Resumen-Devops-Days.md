@@ -54,3 +54,5 @@ Folder | Tema | Resumen
 </body>
 
 </html>
+
+Folder de imagenes
